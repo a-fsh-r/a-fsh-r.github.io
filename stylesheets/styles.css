@@ -341,3 +341,50 @@ a.pub_href:hover {
 .teaching-content p {
   margin-bottom: 4px;
 }
+
+@media screen and (min-width: 961px) {
+  body {
+    padding: 40px 5%;
+  }
+
+  .wrapper {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+  }
+
+  header, footer {
+    width: 270px;
+    float: left;
+    position: fixed;
+  }
+
+  section {
+    width: calc(100% - 330px);
+    float: right;
+    border: none;
+    padding: 0 0 50px;
+  }
+
+  header {
+    padding-right: 0;
+  }
+
+  header ul {
+    position: static;
+  }
+
+  footer {
+    bottom: 40px;
+  }
+}
+
+body {
+  background-color: #161616;
+}
+
+
+
+
+
+
