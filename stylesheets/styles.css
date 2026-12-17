@@ -1,3 +1,18 @@
+@media screen and (min-width: 961px) {
+  body {
+    padding: 40px 3% !important;
+  }
+
+  .wrapper {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  section {
+    width: calc(100% - 330px) !important;
+  }
+}
+
 body {
   background-color: #181818;
   padding:30px;
