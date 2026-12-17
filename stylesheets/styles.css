@@ -1,6 +1,6 @@
 body {
   background-color: #181818;
-  padding:30px;
+  padding:50px;
   font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   color:#d0d0d0;
   font-weight:400;
@@ -55,9 +55,8 @@ a:hover small {
 }
 
 .wrapper {
-  width: 1200px;
-  max-width: 100%;
-  margin: 0 auto;
+  width:860px;
+  margin:0 auto;
 }
 
 blockquote {
@@ -172,9 +171,9 @@ header ul a strong {
 }
 
 section {
-  width: 870px;
-  float: right;
-  padding-bottom: 50px;
+  width:500px;
+  float:right;
+  padding-bottom:50px;
 }
 
 small {
@@ -192,11 +191,11 @@ footer {
   width:270px;
   float:left;
   position:fixed;
-  bottom:30px;
+  bottom:50px;
   -webkit-font-smoothing:subpixel-antialiased;
 }
 
-@media print, screen and (max-width: 1260px) {
+@media print, screen and (max-width: 960px) {
 
   div.wrapper {
     width:auto;
@@ -341,50 +340,3 @@ a.pub_href:hover {
 .teaching-content p {
   margin-bottom: 4px;
 }
-
-@media screen and (min-width: 961px) {
-  body {
-    padding: 40px 5%;
-  }
-
-  .wrapper {
-    width: 100%;
-    max-width: none;
-    margin: 0 auto;
-  }
-
-  header, footer {
-    width: 270px;
-    float: left;
-    position: fixed;
-  }
-
-  section {
-    width: calc(100% - 330px);
-    float: right;
-    border: none;
-    padding: 0 0 50px;
-  }
-
-  header {
-    padding-right: 0;
-  }
-
-  header ul {
-    position: static;
-  }
-
-  footer {
-    bottom: 40px;
-  }
-}
-
-body {
-  background-color: #161616;
-}
-
-
-
-
-
-
