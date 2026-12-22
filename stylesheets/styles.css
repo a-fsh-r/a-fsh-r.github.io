@@ -1,4 +1,87 @@
 body {
+  background-color: #101B2D;
+  padding: 25px;
+  color: #DCE4EF;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  width: 250px;
+}
+
+section {
+  width: calc(100% - 290px);
+  padding-bottom: 30px;
+}
+
+h1 {
+  color: #93C5FD;
+}
+
+a {
+  color: #60A5FA;
+}
+
+a:hover {
+  color: #BFDBFE;
+}
+
+pre, header ul {
+  background-color: #172438;
+  border-color: #2D4059;
+}
+
+.publication-content,
+.teaching-content {
+  color: #DCE4EF;
+}
+
+.image-container {
+  width: 160px;
+  flex-shrink: 0;
+  margin-right: 15px;
+}
+
+.publication-content {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.teaching-content {
+  width: auto;
+  margin-left: 0;
+}
+
+@media screen and (max-width: 960px) {
+  header, section, footer {
+    width: 100%;
+    position: static;
+    float: none;
+  }
+
+  header {
+    padding-right: 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .image-container {
+    width: 30%;
+  }
+}
+
+
+body {
   background-color: #181818;
   padding:50px;
   font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
