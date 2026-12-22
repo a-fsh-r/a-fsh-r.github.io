@@ -384,3 +384,46 @@ a.pub_href:hover {
   background: #444;
   border-radius: 5px;
 }
+
+
+.news {
+  max-height: none;
+  overflow: visible;
+}
+
+.news-window {
+  height: 120px;
+  overflow: hidden;
+}
+
+.news-track {
+  animation: news-scroll 15s linear infinite;
+}
+
+.news-window:hover .news-track {
+  animation-play-state: paused;
+}
+
+@keyframes news-scroll {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-track {
+    animation: none;
+  }
+
+  .news-window {
+    overflow-y: auto;
+  }
+
+  .news-track [aria-hidden="true"] {
+    display: none;
+  }
+}
