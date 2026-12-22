@@ -427,3 +427,18 @@ a.pub_href:hover {
     display: none;
   }
 }
+
+
+
+header h1,
+section > h1:first-of-type {
+  font-size: 32px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+section > h1:not(:first-of-type) {
+  font-size: 24px;
+  font-weight: 500;
+  color: #ffffff;
+}
